@@ -16,9 +16,9 @@ AgoraCloud is a type 2 project and is aimed towards the open market.
 
 | Member Name  | Project Manager | Business Analyst | QA Manager | Architect | Build Manager | Lead Developer |
 |:-------------|:---------------:|:----------------:|:----------:|:---------:|:-------------:|:--------------:|
-| Said Ghamra  | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
-| Waleed Zafar | | ✔ | ✔ | | | ✔ |
-| Marc Frame   | | ✔ | ✔ | | | ✔ |
+| [Said Ghamra](https://github.com/saidghamra) | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| [Waleed Zafar](https://github.com/wzafa074) | | ✔ | ✔ | | | ✔ |
+| [Marc Frame](https://github.com/MarcDAFrame) | | ✔ | ✔ | | | ✔ |
 
 # Objectives
 
