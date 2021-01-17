@@ -1,4 +1,5 @@
-# Outline
+# Description
+
 AgoraCloud is an open source and self hosted cloud coding platform that runs on any Kubernetes cluster.
 
 It allows developers to move their coding workspaces to the cloud, accessible through any browser.
@@ -13,9 +14,11 @@ AgoraCloud is a type 2 project and is aimed towards the open market.
 
 # Team Members and Roles
 
-- Said Ghamra
-- Waleed Zafar
-- Marc Frame
+| Member Name  | Project Manager | Business Analyst | QA Manager | Architect | Build Manager | Lead Developer |
+|:-------------|:---------------:|:----------------:|:----------:|:---------:|:-------------:|:--------------:|
+| Said Ghamra  | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| Waleed Zafar | | ✔ | ✔ | | | ✔ |
+| Marc Frame   | | ✔ | ✔ | | | ✔ |
 
 # Objectives
 
