@@ -9,7 +9,13 @@ With AgoraCloud, teams and developers also have the ability to store documentati
 
 # Project Type
 
+AgoraCloud is a type 2 project and is aimed towards the open market.
+
 # Team Members and Roles
+
+- Said Ghamra
+- Waleed Zafar
+- Marc Frame
 
 # Objectives
 
