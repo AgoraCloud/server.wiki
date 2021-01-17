@@ -23,6 +23,10 @@ AgoraCloud is a type 2 project and is aimed towards the open market.
 
 # Anticipated Risks
 
+None.
+
 # Legal and Social Issues
+
+None.
 
 # Initial Plans for First Release, Tool Setup, ...
