@@ -14,7 +14,7 @@ The following table contains all the environment variables the server container 
 | JWT_REFRESH_EXPIRATION_TIME | The refresh token expiration time in seconds            |           | -             |
 | SMTP_HOST                   | SMTP server host                                        |           | -             |
 | SMTP_PORT                   | SMTP server port                                        |           | -             |
-| SMTP_SECURE                 | SMTP server TLS                                         |           | -             |
+| SMTP_SECURE                 | SMTP server TLS                                         |           | false         |
 | SMTP_USERNAME               | SMTP server username                                    |           | -             |
 | SMTP_PASSWORD               | SMTP server password                                    |           | -             |
 | KUBERNETES_NAMESPACE        | The Kubernetes namespace AgoraCloud is deployed in      |           | agoracloud    |
