@@ -31,6 +31,9 @@ January 15, 2021
 - Postman collections that Said used to store API requests where exported and given to the ui team
 - A GitHub workflows file was created for both the server and ui repositories
     - On push to master, in each repository, a docker container is built and published to DockerHub
+- Both the server and ui repository will have two branches:
+    - `main`: Contains production code. The `develop` branch will be merged into the `main` branch on every release
+    - `develop`: Contains staging code. Individual developers will merge their feature branches into the `develop` branch
 
 ## Decisions
 
