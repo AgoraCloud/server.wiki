@@ -24,7 +24,12 @@ AgoraCloud is a type 2 project and is aimed towards the open market.
 
 ## Benefit to Customers
 
-- Allows developers to leverage _virtually_ unlimited resources in the cloud for their development purposes.
+- Centralizes the creation and management of development workspaces.
+- Allows developers to leverage _virtually_ unlimited resources in the cloud.
+- Negates the need for powerful laptops and workstations.
+- Accessible through virtually any modern web browser.
+- Data is securely stored in the Kubernetes cluster, instead of being stored on the developers machine.
+- Highly available, fault tolerant and deployable on any Kubernetes cluster.
 
 ## Key Things to Accomplish
 
@@ -46,7 +51,7 @@ The docker containers support multiple architectures (amd64, arm64 and arm/v7), 
 
 ## Server Architecture
 
-AgoraClouds backend is built using [Nestjs](https://nestjs.com/) (Nodejs framework) and Typescript. It utilizes MongoDB as a datastore. The server will handle tasks such as authentication, authorization, APIs, communication with the Kubernetes API through the [Kubernetes-Client package](https://github.com/kubernetes-client/javascript) and proxying authenticated connections to the code-server containers.
+AgoraClouds backend is built using [Nestjs](https://nestjs.com/) (Nodejs framework) and Typescript. It utilizes MongoDB as a datastore. The server will handle tasks such as authentication, authorization, APIs, communication with the Kubernetes API through the [Kubernetes-Client package](https://github.com/kubernetes-client/javascript) to CRUD secrets, configmaps, services and deployments and proxying authenticated connections to the code-server containers.
 
 ## UI Architecture
 
@@ -77,11 +82,16 @@ The two repositories:
 - [agoracloud/server](https://github.com/AgoraCloud/server)
 - [agoracloud/ui](https://github.com/AgoraCloud/ui)
 
-As for releases and tool setup, GitHub will be used for everything:
+As for releases and tooling, GitHub will be used for everything:
 
 - **Repository**: GitHub
 - **Task Management**: GitHub Projects/Issues
 - **Wiki**: GitHub Wiki
 - **CI/CD**: GitHub Actions
 
-At the time of writing (January 17, 2021), both the server and ui components of AgoraCloud are already containerized and published on DockerHub. However, they are tagged as latest and are not versioned yet.
+At the time of writing (January 17, 2021), both the server and ui components of AgoraCloud are already and automatically containerized and published to DockerHub. However, both Docker images are tagged as latest and are not versioned yet.
+
+The Docker images can be found here:
+
+- [agoracloud/server](https://hub.docker.com/r/agoracloud/server)
+- [agoracloud/ui](https://hub.docker.com/r/agoracloud/ui)
