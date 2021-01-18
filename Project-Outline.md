@@ -24,6 +24,10 @@ AgoraCloud is a type 2 project and is aimed towards the open market.
 
 # Architecture
 
+## High Level Overview
+
+![AgoraCloud Architecture](https://user-images.githubusercontent.com/35788699/104860095-a4cd0c80-58f7-11eb-8b96-78942141a922.png)
+
 # Anticipated Risks
 
 None.
