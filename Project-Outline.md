@@ -40,6 +40,12 @@ AgoraClouds backend is built using [Nestjs](https://nestjs.com/) (Nodejs framewo
 
 AgoraClouds frontend is built using React and Typescript. The react application will be a PWA, giving users the ability to access the AgoraCloud platform like any other desktop app, if they choose to do so.
 
+## UML Class Diagram
+
+![AgoraCloud Class Diagram](https://user-images.githubusercontent.com/35788699/104860779-cda2d100-58fa-11eb-89b0-3f1c0fb2accb.png)
+
+**Note:** The class diagram is not complete and will be updated as needed.
+
 # Anticipated Risks
 
 None.
