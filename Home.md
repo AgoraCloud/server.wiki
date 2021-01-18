@@ -4,3 +4,4 @@ Welcome to AgoraCloud server wiki!
 - [Project Outline](https://github.com/AgoraCloud/server/wiki/Project-Outline)
 - [Meeting Notes](https://github.com/AgoraCloud/server/wiki/Meeting-Notes)
 - [Environment Variables](https://github.com/AgoraCloud/server/wiki/Environment-Variables)
+- [Events](https://github.com/AgoraCloud/server/wiki/Events)
