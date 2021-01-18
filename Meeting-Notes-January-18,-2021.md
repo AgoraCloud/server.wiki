@@ -4,6 +4,8 @@ January 18, 2021 at 12:00 PM
 
 ## Duration
 
+1 hour and 30 minutes
+
 ## Participants
 
 | Member Name  | Is Present |
