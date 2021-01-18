@@ -23,5 +23,5 @@ Events related to deployments.
 | Event Name             | Description |
 |:----------------------:|-------------|
 | deployment.created | Emitted when a deployment is created. It is handled by the KubernetesClientService, which will create all the necessary Kubernetes secrets, configmaps, services and deployments. |
-| deployment.updated | Emitted when a deployment is updated. It is handled by the KubernetesClientService, which will update the deployment based off the changes. |
+| deployment.updated | Emitted when a deployment is updated. It is handled by the KubernetesClientService, which will update the Kubernetes deployment based off the changes. |
 | deployment.deleted | Emitted when a deployment is deleted. It is handled by the KubernetesClientService, which will delete all the Kubernetes secrets, configmaps, services and deployments. |
