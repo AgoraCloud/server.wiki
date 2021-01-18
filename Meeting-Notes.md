@@ -1,1 +1,2 @@
+- [Meeting Notes January 12, 2021](https://github.com/AgoraCloud/server/wiki/Meeting-Notes---January-12,-2021)
 - [Meeting Notes January 11, 2021](https://github.com/AgoraCloud/server/wiki/Meeting-Notes---January-11,-2021)
