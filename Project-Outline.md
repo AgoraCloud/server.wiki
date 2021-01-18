@@ -28,13 +28,13 @@ AgoraCloud is a type 2 project and is aimed towards the open market.
 
 ![AgoraCloud Architecture](https://user-images.githubusercontent.com/35788699/104860095-a4cd0c80-58f7-11eb-8b96-78942141a922.png)
 
-As seen above, AgoraCloud will be split into two containers, the server and ui. Both the server and ui containers are dockerized, published to DockerHub and deployed on a Kubernetes cluster through the provided [Helm chart](https://github.com/AgoraCloud/server/tree/main/helm-chart).
+As seen above, AgoraCloud will be split into two containers, the server and ui. Both the [server](https://hub.docker.com/r/agoracloud/server) and [ui](https://hub.docker.com/r/agoracloud/ui) containers are dockerized, published to DockerHub and deployed on a Kubernetes cluster through the provided [Helm chart](https://github.com/AgoraCloud/server/tree/main/helm-chart).
 
 The docker containers support multiple architectures (amd64, arm64 and arm/v7), allowing AgoraCloud to run on virtually any Kubernetes cluster.
 
 ## Server Architecture
 
-AgoraClouds backend is built using [Nestjs](https://nestjs.com/) (Nodejs framework) and Typescript. It utilizies MongoDB as a datastore. The server will handle tasks such as Authentication, authorization, APIs, communication with the Kubernetes API through the [Kubernetes-Client package](https://github.com/kubernetes-client/javascript) and proxying authenticated connections to the code-server containers.
+AgoraClouds backend is built using [Nestjs](https://nestjs.com/) (Nodejs framework) and Typescript. It utilizes MongoDB as a datastore. The server will handle tasks such as authentication, authorization, APIs, communication with the Kubernetes API through the [Kubernetes-Client package](https://github.com/kubernetes-client/javascript) and proxying authenticated connections to the code-server containers.
 
 ## UI Architecture
 
