@@ -1,18 +1,14 @@
 ## Date
 
-
-
 ## Duration
-
-
 
 ## Participants
 
-| Member Name | Is Present |
-|:------------|:----------:|
-| Said Ghamra | ✔ |
-| Waleed Zafar | ✔ |
-| Marc Frame | ✔ |
+| Member Name  | Is Present |
+| :----------- | :--------: |
+| Said Ghamra  |     ✔      |
+| Waleed Zafar |     ✔      |
+| Marc Frame   |     ✔      |
 
 ## Goals
 

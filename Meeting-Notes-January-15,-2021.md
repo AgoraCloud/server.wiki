@@ -1,6 +1,6 @@
 ## Date
 
-January 15, 2021
+January 15, 2021 at 4:00 PM
 
 ## Duration
 
@@ -8,11 +8,11 @@ January 15, 2021
 
 ## Participants
 
-| Member Name | Is Present |
-|:------------|:----------:|
-| Said Ghamra | ✔ |
-| Waleed Zafar | ✔ |
-| Marc Frame | ✔ |
+| Member Name  | Is Present |
+| :----------- | :--------: |
+| Said Ghamra  |     ✔      |
+| Waleed Zafar |     ✔      |
+| Marc Frame   |     ✔      |
 
 ## Goals
 
@@ -31,10 +31,10 @@ January 15, 2021
 - Said shows the ui team where they can locate all dto (data transfer objects) in the server repository
 - Postman collections that Said used to store API requests where exported and given to the ui team
 - A GitHub workflows file was created for both the server and ui repositories
-    - On push to master, in each repository, a docker container is built and published to DockerHub
+  - On push to master, in each repository, a docker container is built and published to DockerHub
 - Both the server and ui repositories will have two branches (in addition to feature branches):
-    - `main`: Contains production code. The `develop` branch will be merged into the `main` branch on every release.
-    - `develop`: Contains staging code. Individual developers will merge their feature branches into the `develop` branch.
+  - `main`: Contains production code. The `develop` branch will be merged into the `main` branch on every release.
+  - `develop`: Contains staging code. Individual developers will merge their feature branches into the `develop` branch.
 
 ## Decisions
 

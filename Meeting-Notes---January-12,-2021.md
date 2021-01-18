@@ -1,6 +1,6 @@
 ## Date
 
-January 12, 2021
+January 12, 2021 at 1:30 PM
 
 ## Duration
 
@@ -8,11 +8,11 @@ January 12, 2021
 
 ## Participants
 
-| Member Name | Is Present |
-|:------------|:----------:|
-| Said Ghamra | ✔ |
-| Waleed Zafar | ✔ |
-| Marc Frame | ✔ |
+| Member Name  | Is Present |
+| :----------- | :--------: |
+| Said Ghamra  |     ✔      |
+| Waleed Zafar |     ✔      |
+| Marc Frame   |     ✔      |
 
 ## Goals
 
