@@ -22,6 +22,18 @@ AgoraCloud is a type 2 project and is aimed towards the open market.
 
 # Objectives
 
+## Benefit to Customers
+
+- Allows developers to leverage _virtually_ unlimited resources in the cloud for their development purposes.
+
+## Key Things to Accomplish
+
+- 
+
+## Success Criteria
+
+- 
+
 # Architecture
 
 ## High Level Overview
