@@ -33,11 +33,21 @@ AgoraCloud is a type 2 project and is aimed towards the open market.
 
 ## Key Things to Accomplish
 
--
+- Server is able to communicate with the Kubernetes API and CRUD secrets, configmaps, services and deployments for code-server containers.
+- Server is able to proxy all connections to the relevant code-server containers running in the Kubernetes cluster.
+- Basic project management and wiki functionality.
+- Deployable on any Kubernetes cluster through a Helm chart.
+- UI is intuitive, fast and easy to use.
+- Automated testing and CI/CD.
 
 ## Success Criteria
 
--
+- Users are able to access VS Code, as if it were running natively on their computer, through the browser or PWA.
+- Users are able to document and manage their projects through the provided wiki and project management tools.
+- Achieve at-least 80% branch coverage.
+- Automated Docker image building and publishing.
+- New release every two weeks.
+- Good documentation.
 
 # Architecture
 
