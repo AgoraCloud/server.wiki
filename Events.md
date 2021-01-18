@@ -1,0 +1,27 @@
+# User Events
+
+Events related to users.
+
+| Event Name             | Description |
+|:----------------------:|-------------|
+| user.created         | Emitted when a user is created. An email is sent to the user containing instructions on how to verify their account. |
+| user.forgotPassword  | Emitted when a user forgets their password. An email is sent to the user containing instructions on how to change their password. |
+| user.passwordChanged | Emitted when a user changes their password. An email is sent to the user indicating that their password has been successfully changed. |
+
+# Workspace Events
+
+Events related to workspaces.
+
+| Event Name             | Description |
+|:----------------------:|-------------|
+| workspace.deleted | Emitted when a workspace is deleted. It leads to the deletion of all resources attached to the user, such as wiki pages, boards and deployments. |
+
+# Deployment Events
+
+Events related to deployments.
+
+| Event Name             | Description |
+|:----------------------:|-------------|
+| deployment.created | Emitted when a deployment is created. It is handled by the KubernetesClientService, which will create all the necessary Kubernetes secrets, configmaps, services and deployments. |
+| deployment.updated | Emitted when a deployment is updated. It is handled by the KubernetesClientService, which will update the deployment based off the changes. |
+| deployment.deleted | Emitted when a deploymentis deleted.It is handled by the KubernetesClientService, which will delete all the Kubernetes secrets, configmaps, services and deployments. |
