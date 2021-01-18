@@ -1,6 +1,6 @@
 ## Date
 
-asdasdasd
+
 
 ## Duration
 
