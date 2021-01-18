@@ -34,7 +34,11 @@ The docker containers support multiple architectures (amd64, arm64 and arm/v7), 
 
 ## Server Architecture
 
-AgoraCloud's backend is built using [Nestjs](https://nestjs.com/) (Nodejs framework) and Typescript. It utilizies MongoDB for database purposes. The server will have tasks such as Authentication, authorization, APIs, communication with the Kubernetes API through the [Kubernetes-Client package](https://github.com/kubernetes-client/javascript) and proxying authenticated connections to the code-server containers.
+AgoraClouds backend is built using [Nestjs](https://nestjs.com/) (Nodejs framework) and Typescript. It utilizies MongoDB as a datastore. The server will handle tasks such as Authentication, authorization, APIs, communication with the Kubernetes API through the [Kubernetes-Client package](https://github.com/kubernetes-client/javascript) and proxying authenticated connections to the code-server containers.
+
+## UI Architecture
+
+AgoraClouds frontend is built using React and Typescript. The react application will be a PWA, giving users the ability to access the AgoraCloud platform like any other desktop app, if they choose to do so.
 
 # Anticipated Risks
 
