@@ -14,11 +14,11 @@ AgoraCloud is a type 2 project and is aimed towards the open market.
 
 # Team Members and Roles
 
-| Member Name  | Project Manager | Business Analyst | QA Manager | Architect | Build Manager | Lead Developer |
-|:-------------|:---------------:|:----------------:|:----------:|:---------:|:-------------:|:--------------:|
-| [Said Ghamra](https://github.com/saidghamra) | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
-| [Waleed Zafar](https://github.com/wzafa074) | | ✔ | ✔ | | | ✔ |
-| [Marc Frame](https://github.com/MarcDAFrame) | | ✔ | ✔ | | | ✔ |
+| Member Name                                  | Project Manager | Business Analyst | QA Manager | Architect | Build Manager | Lead Developer |
+| :------------------------------------------- | :-------------: | :--------------: | :--------: | :-------: | :-----------: | :------------: |
+| [Said Ghamra](https://github.com/saidghamra) |        ✔        |        ✔         |     ✔      |     ✔     |       ✔       |       ✔        |
+| [Waleed Zafar](https://github.com/wzafa074)  |                 |        ✔         |     ✔      |           |               |       ✔        |
+| [Marc Frame](https://github.com/MarcDAFrame) |                 |        ✔         |     ✔      |           |               |       ✔        |
 
 # Objectives
 
@@ -28,11 +28,11 @@ AgoraCloud is a type 2 project and is aimed towards the open market.
 
 ## Key Things to Accomplish
 
-- 
+-
 
 ## Success Criteria
 
-- 
+-
 
 # Architecture
 
@@ -56,7 +56,7 @@ AgoraClouds frontend is built using React and Typescript. The react application 
 
 ![AgoraCloud Class Diagram](https://user-images.githubusercontent.com/35788699/104860779-cda2d100-58fa-11eb-89b0-3f1c0fb2accb.png)
 
-**Note:** The class diagram is not complete and will be updated as needed.
+**Note:** The class diagram is not complete and will be updated as development progresses.
 
 # Anticipated Risks
 
@@ -67,3 +67,21 @@ None.
 None.
 
 # Initial Plans for First Release, Tool Setup, ...
+
+The AgoraCloud GitHub organization is split into two teams, the frontend and backend team. Each team has their own repository, where they store code, manage tasks and issues, build and release. This was done to create as little friction as possible between the two teams and accelerate development efforts.
+
+All documentation pertaining to the Capstone I course will be stored in the [agoracloud/server wiki](https://github.com/AgoraCloud/server/wiki).
+
+The two repositories:
+
+- [agoracloud/server](https://github.com/AgoraCloud/server)
+- [agoracloud/ui](https://github.com/AgoraCloud/ui)
+
+As for releases and tool setup, GitHub will be used for everything:
+
+- **Repository**: GitHub
+- **Task Management**: GitHub Projects/Issues
+- **Wiki**: GitHub Wiki
+- **CI/CD**: GitHub Actions
+
+At the time of writing (January 17, 2021), both the server and ui components of AgoraCloud are already containerized and published on DockerHub. However, they are tagged as latest and are not versioned yet.
