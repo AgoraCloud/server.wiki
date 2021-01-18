@@ -25,7 +25,7 @@ AgoraCloud is a type 2 project and is aimed towards the open market.
 ## Benefit to Customers
 
 - Centralizes the creation and management of development workspaces.
-- Allows developers to leverage _virtually_ unlimited resources in the cloud.
+- Allows developers to leverage _virtually_ unlimited resources in the cloud, anywhere, anytime.
 - Negates the need for powerful laptops and workstations.
 - Accessible through virtually any modern web browser.
 - Data is securely stored in the Kubernetes cluster, instead of being stored on the developers machine.
