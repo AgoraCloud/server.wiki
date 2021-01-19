@@ -16,7 +16,7 @@ Events related to workspaces.
 |    Event Name     | Description                                                                                                                                      |
 | :---------------: | ------------------------------------------------------------------------------------------------------------------------------------------------ |
 | workspace.deleted | Emitted when a workspace is deleted. It leads to the deletion of all resources attached to the workspace, such as wiki pages, boards and deployments. |
-| workspace.user.removed | Emitted when a user is removed from a workspace. It leads to the deletion of all user created wiki resources in the workspace such as pages, tasks and deployments. |
+| workspace.user.removed | Emitted when a user is removed from a workspace. It leads to the deletion of all user created resources in the workspace such as pages, tasks and deployments. |
 
 # Deployment Events
 
