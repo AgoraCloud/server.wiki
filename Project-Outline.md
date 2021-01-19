@@ -53,7 +53,7 @@ AgoraCloud is a type 2 project and is aimed towards the open market.
 
 ## High Level Overview
 
-![AgoraCloud Architecture](https://user-images.githubusercontent.com/35788699/104860095-a4cd0c80-58f7-11eb-8b96-78942141a922.png)
+![AgoraCloud Architecture](https://user-images.githubusercontent.com/35788699/105087571-aa962f80-5a68-11eb-9371-7642671ef391.png)
 
 As seen above, AgoraCloud will be split into two containers, the server and ui. Both the [server](https://hub.docker.com/r/agoracloud/server) and [ui](https://hub.docker.com/r/agoracloud/ui) containers are dockerized, published to DockerHub and deployed on a Kubernetes cluster through the provided [Helm chart](https://github.com/AgoraCloud/server/tree/main/helm-chart).
 
