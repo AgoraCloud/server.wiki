@@ -9,9 +9,7 @@ The following table contains all the environment variables the server container 
 | ADMIN_EMAIL                 | string        | The email of the admin user created on first startup    |    ✔     |       -       |
 | ADMIN_PASSWORD              | string        | The password of the admin user created on first startup |    ✔     |       -       |
 | JWT_ACCESS_SECRET           | string        | The access token secret                                 |    ✔     |       -       |
-| JWT_ACCESS_EXPIRATION_TIME  | number        | The access token expiration time in seconds             |    ✔     |       -       |
 | JWT_REFRESH_SECRET          | string        | The refresh token secret                                |    ✔     |       -       |
-| JWT_REFRESH_EXPIRATION_TIME | number        | The refresh token expiration time in seconds            |    ✔     |       -       |
 | SMTP_HOST                   | string        | SMTP server host                                        |    ✔     |       -       |
 | SMTP_PORT                   | number        | SMTP server port                                        |    ✔     |       -       |
 | SMTP_SECURE                 | boolean       | SMTP server TLS                                         |    ✔     |       -       |
