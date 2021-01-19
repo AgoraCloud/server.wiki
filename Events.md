@@ -5,7 +5,7 @@ Events related to users.
 |      Event Name      | Description                                                                                                                            |
 | :------------------: | -------------------------------------------------------------------------------------------------------------------------------------- |
 |     user.created     | Emitted when a user is created. An email is sent to the user containing instructions on how to verify their account.                   |
-|     user.deleted     | TODO: add description |
+|     user.deleted     | Emitted when a user is deleted. The user is removed from any workspaces they were previously in and any deployments, tasks and wiki pages are deleted. |
 | user.forgotPassword  | Emitted when a user forgets their password. An email is sent to the user containing instructions on how to change their password.      |
 | user.passwordChanged | Emitted when a user changes their password. An email is sent to the user indicating that their password has been successfully changed. |
 
