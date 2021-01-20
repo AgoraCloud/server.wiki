@@ -97,9 +97,11 @@ As for releases and tooling, GitHub will be used for everything:
 - **Repository**: GitHub
 - **Task Management**: GitHub Projects/Issues
 - **Wiki**: GitHub Wiki
-- **CI/CD**: GitHub Actions
+- **CI/CD**: GitHub Actions/Workflows
 
-At the time of writing (January 17, 2021), both the server and ui components of AgoraCloud are already and automatically containerized and published to DockerHub. However, both Docker images are tagged as latest and are not versioned yet.
+At the time of writing (January 20, 2021):
+- Both the server and ui components of AgoraCloud are already and automatically containerized and published to DockerHub. However, both Docker images are tagged as latest and are not versioned yet.
+- Each repository will have two branches: `main` and `develop`. Feature branches will be pushed to the `develop` branch through pull requests. A second pull request will be opened from the `develop` branch into the `main` branch. Currently, on push to `main`, the configured GitHub workflow will run and build the necessary containers.
 
 The Docker images can be found here:
 
