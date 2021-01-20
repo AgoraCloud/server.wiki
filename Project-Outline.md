@@ -104,8 +104,9 @@ At the time of writing (January 20, 2021):
 - Each repository will have two branches: `main` and `develop`.
 - Feature branches will be merged into the `develop` branch through pull requests.
 - A second pull request will be opened from the `develop` branch into the `main` branch.
-- When the pull request is approved and merged, the configured GitHub workflow, for both repositories, will run, building the necessary containers and publishing them to DockerHub.
-- Currently, both Docker images are tagged as latest and are not versioned yet.
+- When the pull request is approved and merged, the configured GitHub workflow will run, building the necessary containers and publishing them to DockerHub.
+- Both Docker images are tagged as latest and are not versioned yet.
+- In a few weeks, we plan on introducing pull request checks (build, test and lint) for the `main` and `develop` branches for both repositories. This will be implemented when tests have been written.
 
 The Docker images can be found here:
 
