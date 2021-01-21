@@ -1,6 +1,6 @@
 ## Date
 
-January 21, 2021
+January 21, 2021 at 3:45 PM
 
 ## Duration
 
