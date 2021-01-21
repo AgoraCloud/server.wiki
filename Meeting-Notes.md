@@ -1,8 +1,8 @@
-# Meeting Notes Template
+## Template
 
 [Meeting Notes Template](https://github.com/AgoraCloud/server/wiki/Meeting-Notes-Template)
 
-# Meeting Notes
+## Meeting Notes
 
 - [January 21, 2021](https://github.com/AgoraCloud/server/wiki/Meeting-Notes-January-21,-2021)
 - [January 18, 2021](https://github.com/AgoraCloud/server/wiki/Meeting-Notes-January-18,-2021)
