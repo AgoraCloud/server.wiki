@@ -6,8 +6,6 @@ January 21, 2021
 
 1 hour
 
-Started at 3:45 PM
-
 ## Participants
 
 | Member Name  | Is Present |
