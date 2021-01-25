@@ -10,7 +10,7 @@ Welcome to the AgoraCloud server wiki!
 
 ## Server
 
-- [Feature Suggestions](https://github.com/AgoraCloud/server/wiki/Feature-Suggestions)
 - [REST APIs](https://github.com/AgoraCloud/server/wiki/REST-APIs)
 - [Environment Variables](https://github.com/AgoraCloud/server/wiki/Environment-Variables)
 - [Events](https://github.com/AgoraCloud/server/wiki/Events)
+- [Feature Suggestions](https://github.com/AgoraCloud/server/wiki/Feature-Suggestions)
