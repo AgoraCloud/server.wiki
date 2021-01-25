@@ -1,6 +1,10 @@
-## January 25th, 2021
+## Date
 
-## 1 Hour (12-08pm - 1:08pm)
+January 25th, 2021 at 12:00 PM
+
+## Duration
+
+1 Hour
 
 ## Participants
 
