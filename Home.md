@@ -1,9 +1,15 @@
-Welcome to AgoraCloud server wiki!
+# AgoraCloud Server
 
-**Table of Contents**
+Welcome to the AgoraCloud server wiki!
+
+## Administration
 
 - [Project Outline](https://github.com/AgoraCloud/server/wiki/Project-Outline)
 - [Meeting Notes](https://github.com/AgoraCloud/server/wiki/Meeting-Notes)
+- [Sprints Schedule](https://github.com/AgoraCloud/server/wiki/Sprints-Schedule)
+
+## Server
+
 - [Feature Suggestions](https://github.com/AgoraCloud/server/wiki/Feature-Suggestions)
 - [REST APIs](https://github.com/AgoraCloud/server/wiki/REST-APIs)
 - [Environment Variables](https://github.com/AgoraCloud/server/wiki/Environment-Variables)

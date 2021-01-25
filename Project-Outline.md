@@ -46,7 +46,7 @@ AgoraCloud is a type 2 project and is aimed towards the open market.
 - Users are able to document and manage their projects through the provided wiki and project management tools.
 - Achieve at-least 80% branch coverage.
 - Automated Docker image building and publishing.
-- New release every two weeks.
+- New release every week.
 - Good documentation.
 
 # Architecture

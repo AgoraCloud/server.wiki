@@ -2,20 +2,20 @@
 
 Events related to users.
 
-|      Event Name      | Description                                                                                                                            |
-| :------------------: | -------------------------------------------------------------------------------------------------------------------------------------- |
-|     user.created     | Emitted when a user is created. An email is sent to the user containing instructions on how to verify their account.                   |
+|      Event Name      | Description                                                                                                                                                             |
+| :------------------: | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|     user.created     | Emitted when a user is created. An email is sent to the user containing instructions on how to verify their account.                                                    |
 |     user.deleted     | Emitted when a user is deleted. The user is removed from any workspaces they were previously in. Any of the user created deployments, tasks and wiki pages are deleted. |
-| user.forgotPassword  | Emitted when a user forgets their password. An email is sent to the user containing instructions on how to change their password.      |
-| user.passwordChanged | Emitted when a user changes their password. An email is sent to the user indicating that their password has been successfully changed. |
+| user.forgotPassword  | Emitted when a user forgets their password. An email is sent to the user containing instructions on how to change their password.                                       |
+| user.passwordChanged | Emitted when a user changes their password. An email is sent to the user indicating that their password has been successfully changed.                                  |
 
 # Workspace Events
 
 Events related to workspaces.
 
-|    Event Name     | Description                                                                                                                                      |
-| :---------------: | ------------------------------------------------------------------------------------------------------------------------------------------------ |
-| workspace.deleted | Emitted when a workspace is deleted. It leads to the deletion of all resources attached to the workspace, such as wiki pages, boards and deployments. |
+|       Event Name       | Description                                                                                                                                                    |
+| :--------------------: | -------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|   workspace.deleted    | Emitted when a workspace is deleted. It leads to the deletion of all resources attached to the workspace, such as wiki pages, boards and deployments.          |
 | workspace.user.removed | Emitted when a user is removed from a workspace. It leads to the deletion of all user created resources in the workspace such as pages, tasks and deployments. |
 
 # Deployment Events
