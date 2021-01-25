@@ -1,6 +1,6 @@
 ## Date
 
-January 25th, 2021 at 12:00 PM
+January 25, 2021 at 12:00 PM
 
 ## Duration
 
