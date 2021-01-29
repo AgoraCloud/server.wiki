@@ -24,7 +24,7 @@ January 29, 2021 at 9:40 PM
 ## Discussion Topics
 
 - Sprint 1 issues, where we stand, what's done and what still needs to get done
-- Sprint 2 issues
+- Sprint 2 issues and what we can tackle next week
 - How the create deployment workflow should look like in the ui (linear or vertical stepper)
 - Naming convention for styled components in the ui
 
@@ -39,3 +39,4 @@ January 29, 2021 at 9:40 PM
 
 - In sprint 2, the ui team will work primarily on the side menu and deployments page
 - The snackbar should be a global "component" such that any page can use it
+- Use steppers to aid and guide the user in creating a VSCode deployment
