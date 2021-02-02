@@ -1,6 +1,6 @@
 ## Date
 
-January 29, 2021 at 9:40 PM
+January 29, 2021 at 9:40 AM
 
 ## Duration
 
