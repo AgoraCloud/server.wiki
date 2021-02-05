@@ -4,6 +4,8 @@ February 5, 2021 at 11:30 PM
 
 ## Duration
 
+1 hour
+
 ## Participants
 
 | Member Name  | Is Present |
@@ -14,7 +16,10 @@ February 5, 2021 at 11:30 PM
 
 ## Goals
 
--
+- Discuss the UI team Sprint 1 progress
+- Discuss the server team Sprint 2 progress
+- Plan Sprint 3 issues for the server team
+- Plan Sprint 3 issues for the ui team
 
 ## Discussion Topics
 
