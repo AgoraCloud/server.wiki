@@ -44,3 +44,4 @@ February 5, 2021 at 11:30 PM
 - We discussed ui sprint 3 what needs to be done
 
 - Marc showed and explained the snackbar store to Waleed
+- March explained the theming strategy used for material-ui to Waleed
