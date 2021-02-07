@@ -1,7 +1,7 @@
 # Authentication REST APIs
 
 | API                       | Method | Description                                                                        |
-| ------------------------- | :----: | ---------------------------------------------------------------------------------- |
+| :------------------------ | :----: | :--------------------------------------------------------------------------------- |
 | /api/auth/register        |  POST  | Create a new account                                                               |
 | /api/auth/login           |  POST  | Log in, sets cookies in the browser containing the JWT token and JWT refresh token |
 | /api/auth/logout          |  POST  | Log out, clears the browser cookies containing the JWT token and JWT refresh token |
@@ -13,7 +13,7 @@
 # Users REST APIs
 
 | API       | Method | Description                                    |
-| --------- | :----: | ---------------------------------------------- |
+| :-------- | :----: | :--------------------------------------------- |
 | /api/user |  GET   | Get the current signed in users information    |
 | /api/user |  PUT   | Update the current signed in users information |
 | /api/user | DELETE | Delete the current signed in user              |
@@ -21,7 +21,7 @@
 # Workspaces REST APIs
 
 | API                 | Method | Description                               |
-| ------------------- | :----: | ----------------------------------------- |
+| :------------------ | :----: | :---------------------------------------- |
 | /api/workspaces     |  GET   | Get all the users workspaces              |
 | /api/workspaces/:id |  GET   | Get the users workspace with the given id |
 | /api/workspaces     |  POST  | Create a workspace                        |
@@ -31,7 +31,7 @@
 # Deployment REST APIs
 
 | API                                                  | Method | Description                                                               |
-| ---------------------------------------------------- | :----: | ------------------------------------------------------------------------- |
+| :--------------------------------------------------- | :----: | :------------------------------------------------------------------------ |
 | /api/workspaces/:workspaceId/deployments             |  GET   | Get all the users deployments in the given workspace                      |
 | /api/workspaces/:workspaceId/deployments/:id         |  GET   | Get the users deployments with the given id in the given workspace        |
 | /api/workspaces/:workspaceId/deployments/images      |  GET   | Get all the allowed deployment images                                     |
@@ -44,5 +44,12 @@
 # Proxy REST APIs
 
 | API                   | Method | Description                                           |
-| --------------------- | :----: | ----------------------------------------------------- |
+| :-------------------- | :----: | :---------------------------------------------------- |
 | /proxy/:deploymentId/ |  All   | Proxies all connections to the code-server deployment |
+
+# Health REST APIs
+
+| API                   | Method | Description                                     |
+| :-------------------- | :----: | :---------------------------------------------- |
+| /api/health/readiness |  GET   | Get the readiness state of the server container |
+| /api/health/liveness  |  GET   | Get the liveness state of the server container  |
