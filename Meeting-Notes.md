@@ -4,6 +4,7 @@
 
 ## Meeting Notes
 
+- [February 8, 2021](https://github.com/AgoraCloud/server/wiki/Meeting-Notes-February-8,-2021)
 - [February 5, 2021](https://github.com/AgoraCloud/server/wiki/Meeting-Notes-February-5,-2021)
 - [February 1, 2021](https://github.com/AgoraCloud/server/wiki/Meeting-Notes-February-1,-2021)
 - [January 29, 2021](https://github.com/AgoraCloud/server/wiki/Meeting-Notes-January-29,-2021)
