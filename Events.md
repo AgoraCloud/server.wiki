@@ -13,11 +13,12 @@ Events related to users.
 
 Events related to workspaces.
 
-|       Event Name       | Description                                                                                                                                                    |
-| :--------------------: | -------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-|   workspace.created    | Emitted when a workspace is created. It leads to the creation of a Kubernetes namespace where all workspace related Kubernetes resources will reside.          |
-|   workspace.deleted    | Emitted when a workspace is deleted. It leads to the deletion of all resources attached to the workspace, such as wiki pages, boards and deployments.          |
-| workspace.user.removed | Emitted when a user is removed from a workspace. It leads to the deletion of all user created resources in the workspace such as pages, tasks and deployments. |
+|       Event Name       | Description                                                                                                                                                                                                     |
+| :--------------------: | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|   workspace.created    | Emitted when a workspace is created. It leads to the creation of a Kubernetes namespace where all workspace related Kubernetes resources will reside.                                                           |
+|   workspace.updated    | Emitted when a workspaces resource quotas are updated. It leads to the modification of the allowed resource quotas in the Kubernetes resource quota previously created for the workspaces Kubernetes namespace. |
+|   workspace.deleted    | Emitted when a workspace is deleted. It leads to the deletion of all resources attached to the workspace, such as wiki pages, boards and deployments.                                                           |
+| workspace.user.removed | Emitted when a user is removed from a workspace. It leads to the deletion of all user created resources in the workspace such as pages, tasks and deployments.                                                  |
 
 # Deployment Events
 
