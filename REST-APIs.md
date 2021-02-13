@@ -28,7 +28,7 @@
 | /api/workspaces/:id |  PUT   | Update a workspace with the given id      |
 | /api/workspaces/:id | DELETE | Delete a workspace with the given id      |
 
-# Deployment REST APIs
+# Deployments REST APIs
 
 | API                                                  | Method | Description                                                               |
 | :--------------------------------------------------- | :----: | :------------------------------------------------------------------------ |
@@ -53,3 +53,25 @@
 | :-------------------- | :----: | :---------------------------------------------- |
 | /api/health/readiness |  GET   | Get the readiness state of the server container |
 | /api/health/liveness  |  GET   | Get the liveness state of the server container  |
+
+# Wiki REST APIs
+
+## Wiki Sections REST APIs
+
+| API                                       | Method | Description                                                         |
+| ----------------------------------------- | :----: | :------------------------------------------------------------------ |
+| /api/workspaces/:workspaceId/sections     |  GET   | Get all the users wiki sections in the given workspace              |
+| /api/workspaces/:workspaceId/sections/:id |  GET   | Get the users wiki section with the given id in the given workspace |
+| /api/workspaces/:workspaceId/sections     |  POST  | Create a wiki section in the given workspace                        |
+| /api/workspaces/:workspaceId/sections/:id |  PUT   | Update a wiki section with the given id in the given workspace      |
+| /api/workspaces/:workspaceId/sections/:id | DELETE | Delete a wiki section with the given id in the given workspace      |
+
+## Wiki Pages REST APIs
+
+| API                                                        | Method | Description                                                                       |
+| ---------------------------------------------------------- | :----: | :-------------------------------------------------------------------------------- |
+| /api/workspaces/:workspaceId/sections/:sectionId/pages     |  GET   | Get all the users wiki pages in the given wiki section and workspace              |
+| /api/workspaces/:workspaceId/sections/:sectionId/pages/:id |  GET   | Get the users wiki page with the given id in the given wiki section and workspace |
+| /api/workspaces/:workspaceId/sections/:sectionId/pages     |  POST  | Create a wiki page in the given wiki section and workspace                        |
+| /api/workspaces/:workspaceId/sections/:sectionId/pages/:id |  PUT   | Update a wiki page with the given id in the given wiki section and workspace      |
+| /api/workspaces/:workspaceId/sections/:sectionId/pages/:id | DELETE | Delete a wiki page with the given id in the given wiki section and workspace      |

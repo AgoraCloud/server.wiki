@@ -29,3 +29,11 @@ Events related to deployments.
 | deployment.created | Emitted when a deployment is created. It is handled by the KubernetesClientService, which will create all the necessary Kubernetes secrets, configmaps, services and deployments. |
 | deployment.updated | Emitted when a deployment is updated. It is handled by the KubernetesClientService, which will update the Kubernetes deployment based off the changes.                            |
 | deployment.deleted | Emitted when a deployment is deleted. It is handled by the KubernetesClientService, which will delete all the Kubernetes secrets, configmaps, services and deployments.           |
+
+# Wiki Events
+
+Events related to wiki sections and pages.
+
+|      Event Name      | Description                                                                                                                              |
+| :------------------: | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| wiki.section.deleted | Emitted when a wiki section is deleted. It is handled by the WikiPagesService, which will delete all wiki pages under that wiki section. |
