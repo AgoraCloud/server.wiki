@@ -75,3 +75,33 @@
 | /api/workspaces/:workspaceId/sections/:sectionId/pages     |  POST  | Create a wiki page in the given wiki section and workspace                        |
 | /api/workspaces/:workspaceId/sections/:sectionId/pages/:id |  PUT   | Update a wiki page with the given id in the given wiki section and workspace      |
 | /api/workspaces/:workspaceId/sections/:sectionId/pages/:id | DELETE | Delete a wiki page with the given id in the given wiki section and workspace      |
+
+# Projects REST APIs
+
+| API                                       | Method | Description                                                     |
+| ----------------------------------------- | :----: | --------------------------------------------------------------- |
+| /api/workspaces/:workspaceId/projects     |  GET   | Get all the users projects in the given workspace               |
+| /api/workspaces/:workspaceId/projects/:id |  GET   | Get the users projects with the given id in the given workspace |
+| /api/workspaces/:workspaceId/projects     |  POST  | Create a project in the given workspace                         |
+| /api/workspaces/:workspaceId/projects/:id |  PUT   | Update a project with the given id in the given workspace       |
+| /api/workspaces/:workspaceId/projects/:id | DELETE | Delete a project with the given id in the given workspace       |
+
+## Lanes REST APIs
+
+| API                                                        | Method | Description                                                        |
+| ---------------------------------------------------------- | :----: | ------------------------------------------------------------------ |
+| /api/workspaces/:workspaceId/projects/:projectId/lanes     |  GET   | Get all the lanes in the given project and workspace               |
+| /api/workspaces/:workspaceId/projects/:projectId/lanes/:id |  GET   | Get the lane with the given id in the given project and workspace  |
+| /api/workspaces/:workspaceId/projects/:projectId/lanes     |  POST  | Create a lane in the given project and workspace                   |
+| /api/workspaces/:workspaceId/projects/:projectId/lanes/:id |  PUT   | Update a lane with the given id in the given project and workspace |
+| /api/workspaces/:workspaceId/projects/:projectId/lanes/:id | DELETE | Delete a lane with the given id in the given project and workspace |
+
+## Tasks REST APIs
+
+| API                                                                      | Method | Description                                                             |
+| ------------------------------------------------------------------------ | :----: | ----------------------------------------------------------------------- |
+| /api/workspaces/:workspaceId/projects/:projectId/lanes/:laneId/tasks     |  GET   | Get all the tasks in the given project lane and workspace               |
+| /api/workspaces/:workspaceId/projects/:projectId/lanes/:laneId/tasks/:id |  GET   | Get the task with the given id in the given project lane and workspace  |
+| /api/workspaces/:workspaceId/projects/:projectId/lanes/:laneId/tasks     |  POST  | Create a task in the given project lane and workspace                   |
+| /api/workspaces/:workspaceId/projects/:projectId/lanes/:laneId/tasks/:id |  PUT   | Update a task with the given id in the given project lane and workspace |
+| /api/workspaces/:workspaceId/projects/:projectId/lanes/:laneId/tasks/:id | DELETE | Delete a task with the given id in the given project lane and workspace |

@@ -37,3 +37,11 @@ Events related to wiki sections and pages.
 |      Event Name      | Description                                                                                                                              |
 | :------------------: | ---------------------------------------------------------------------------------------------------------------------------------------- |
 | wiki.section.deleted | Emitted when a wiki section is deleted. It is handled by the WikiPagesService, which will delete all wiki pages under that wiki section. |
+
+# Project Events
+
+Events related to projects.
+
+|   Event Name    | Description                                                                                                           |
+| :-------------: | --------------------------------------------------------------------------------------------------------------------- |
+| project.deleted | Emitted when a project is deleted. It is handled by the LanesService, which will delete all lanes under that project. |
