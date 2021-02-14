@@ -42,6 +42,8 @@ Events related to wiki sections and pages.
 
 Events related to projects.
 
-|   Event Name    | Description                                                                                                           |
-| :-------------: | --------------------------------------------------------------------------------------------------------------------- |
-| project.deleted | Emitted when a project is deleted. It is handled by the LanesService, which will delete all lanes under that project. |
+|      Event Name      | Description                                                                                                                                                 |
+| :------------------: | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|   project.created    | Emitted when a project is created. It is handled by the ProjectLanesService, which will create three lanes under that project, `To Do`, `Doing` and `Done`. |
+|   project.deleted    | Emitted when a project is deleted. It is handled by the ProjectLanesService, which will delete all lanes under that project.                                |
+| project.lane.deleted | Emitted when a project lane is deleted. It is handled by the ProjectTasksService, which will delete all tasks under that project lane.                      |
