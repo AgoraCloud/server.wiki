@@ -23,7 +23,7 @@ February 22, 2021 at 12:20 PM
 ## Discussion Topics
 
 - Said discussed all the changes he had to make during Sprint 4 to implement Swagger (used for API documentation), wiki APIs and projects APIs
-- The advantages and disadvantages of using the server model for the ui forms instead of using custom flattened out models that are ui specific
+- The advantages and disadvantages of using the server model for the ui forms instead of using custom and ui specific flattened out models
 - The layout of the wiki (wiki sections and wiki pages)
 - How a user will create, edit and delete a workspace
 - Create deployments flow
