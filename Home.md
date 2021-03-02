@@ -13,4 +13,5 @@ Welcome to the AgoraCloud server wiki!
 - [REST APIs](https://github.com/AgoraCloud/server/wiki/REST-APIs)
 - [Environment Variables](https://github.com/AgoraCloud/server/wiki/Environment-Variables)
 - [Events](https://github.com/AgoraCloud/server/wiki/Events)
+- [Authorization](https://github.com/AgoraCloud/server/wiki/Authorization)
 - [Feature Suggestions](https://github.com/AgoraCloud/server/wiki/Feature-Suggestions)
