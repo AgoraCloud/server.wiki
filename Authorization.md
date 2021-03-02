@@ -33,6 +33,7 @@ A workspace admin can:
 - Assign and retract CRUD permissions to/from users in that specific workspace (for example, grant a user the ability to CRUD deployments only)
 - Add and remove users from the workspace
 - CRUD all deployments, wiki sections, wiki pages, projects, project lanes and project tasks in the given workspace
+- Limit a user to create x number of deployments only
 
 # Others
 

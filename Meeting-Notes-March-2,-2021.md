@@ -26,7 +26,6 @@ March 1, 2021 at 1:00 PM
 - How authorization should be handled and what authorization approach will be used (permissions, roles, admin users, etc)
 - How metrics should be displayed for deployments and workspaces in the ui
 - Audit logs
-- How workspace settings and metrics should be displayed
 - How users should be able to access workspace functionality (such as creating a workspace or changing a workspaces settings)
 
 ## Action Items
@@ -40,5 +39,5 @@ March 1, 2021 at 1:00 PM
 
 - We will be using the Civo Kubernetes cluster for any demos
 - We will use gauges to display cpu, memory and storage utilization for workspaces and deployments
-- Super and workspace admins will be able to see an audit log of all actions performed on Agoracloud (for example, as an administrator of workspace x, I can see that user y created a deployment z)
+- Super and workspace admins will be able to see an audit log of all actions performed on Agoracloud (for example, as an administrator of workspace x, I can see that user y created a deployment z at a specific time)
 - We will create a new `Workspace` section in the side menu that will display all available actions for workspaces (`Create Workspace`, `Settings` and `Metrics`)
