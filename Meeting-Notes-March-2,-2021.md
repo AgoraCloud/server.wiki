@@ -27,6 +27,7 @@ March 1, 2021 at 1:00 PM
 - How metrics should be displayed for deployments and workspaces in the ui
 - Audit logs
 - How users should be able to access workspace functionality (such as creating a workspace or changing a workspaces settings)
+- What the deployment information page should look ike (how we display a deployments resource usage and logs)
 
 ## Action Items
 
