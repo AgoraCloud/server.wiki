@@ -117,7 +117,7 @@ For example, for a user to create a project task, they would need to have the fo
 
 The permission schema will be used to keep track of a users roles and permissions.
 
-For example, a user with the ability to create deployments only would have the following permissions entry:
+For example, a user with full access to deployments only would have the following permissions entry:
 
 ```json
 {
