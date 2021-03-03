@@ -35,131 +35,96 @@ A workspace admin can, for a specific workspace:
 
 ## Permissions
 
+At a high level, this is what the hierarchy of resources in AgoraCloud looks like:
+
+- Workspaces
+  - Deployments
+  - Projects
+    - Project Lanes
+      - Project Tasks
+  - Wiki Sections
+    - Wiki Pages
+
+For example, a user needs to have the following permissions to create a project task:
+
+- `project_tasks:create`
+- `project_lanes:read`
+- `projects:read`
+- `workspaces:read`
+
 ### Workspaces
 
-- `workspace:create`
-- `workspace:read`
-- `workspace:update`
-- `workspace:delete`
+- `workspaces:create`
+- `workspaces:read`
+- `workspaces:update`
+- `workspaces:delete`
 
 ### Deployments
 
-- `deployment:create`
-- `deployment:read`
-- `deployment:proxy`
-- `deployment:update`
-- `deployment:delete`
+- `deployments:create`
+- `deployments:read`
+- `deployments:proxy`
+- `deployments:update`
+- `deployments:delete`
 
 ### Wiki
 
 #### Wiki Sections
 
-- `wiki_section:create`
-- `wiki_section:read`
-- `wiki_section:update`
-- `wiki_section:delete`
+- `wiki_sections:create`
+- `wiki_sections:read`
+- `wiki_sections:update`
+- `wiki_sections:delete`
 
 #### Wiki Pages
 
-- `wiki_page:create`
-- `wiki_page:read`
-- `wiki_page:update`
-- `wiki_page:delete`
+- `wiki_pages:create`
+- `wiki_pages:read`
+- `wiki_pages:update`
+- `wiki_pages:delete`
 
 ### Projects
 
 #### Projects
 
-- `project:create`
-- `project:read`
-- `project:update`
-- `project:delete`
+- `projects:create`
+- `projects:read`
+- `projects:update`
+- `projects:delete`
 
 #### Project Lanes
 
-- `project_lane:create`
-- `project_lane:read`
-- `project_lane:update`
-- `project_lane:delete`
+- `project_lanes:create`
+- `project_lanes:read`
+- `project_lanes:update`
+- `project_lanes:delete`
 
 #### Project Tasks
 
-- `project_task:create`
-- `project_task:read`
-- `project_task:update`
-- `project_task:delete`
+- `project_tasks:create`
+- `project_tasks:read`
+- `project_tasks:update`
+- `project_tasks:delete`
 
 ## New Models
 
 ### Permission
 
-```json
-{
-  "id": "6018c8a1dc4e424ecffd9b94",
-  "user": {
-    "id": "6018c8a1dc4e424ecffd9c12"
-  },
-  "permissions": ["workspace:create", "workspace:read", "workspace:update", "workspace:delete"]
-}
-```
-
-and
+The permission schema will be used to keep track of a users roles and permissions. This is what a users permission object could look like:
 
 ```json
 {
   "id": "6018c8a1dc4e424ecffd9b94",
   "user": {
-    "id": "6018c8a1dc4e424ecffd9c12"
+    "id": "61218c8a1dc4e424ecffd9b81"
   },
-  "workspace": {
-    "id": "2428c8a1dc4e424ecffd9c12"
-  },
-  "permissions": ["deployment:create", "deployment:read", "deployment:update", "deployment:delete"]
-}
-```
-
-## Updated Models Example
-
-### User
-
-```json
-{
-  "id": "6018c8a1dc4e424ecffd9b94",
-  "fullName": "Said G",
-  "email": "s.ghamra@hotmail.com",
-  "roles": ["admin"]
-}
-```
-
-or
-
-```json
-{
-  "id": "6018c8a1dc4e424ecffd9b94",
-  "fullName": "Said G",
-  "email": "s.ghamra@hotmail.com",
-  "roles": ["user"]
-}
-```
-
-### Workspace
-
-```json
-{
-  "id": "602e9fc2b16e7615190d2162",
-  "name": "Testing1231313",
-  "properties": {
-    "resources": {
-      "cpuCount": 2
+  "roles": ["user"],
+  "permissions": ["workspaces:create"],
+  "workspaces": {
+    "workspaceIdHere": {
+      "roles": ["user"],
+      "permissions": ["deployments:create"]
     }
-  },
-  "users": [
-    {
-      "roles": ["admin"],
-      "user": {
-        "id": "6018c8a1dc4e424ecffd9b94"
-      }
-    }
-  ]
+  }
 }
 ```
