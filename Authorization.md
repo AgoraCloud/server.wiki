@@ -69,6 +69,11 @@ For example, a user needs to have the following permissions to create a project 
 
 ### Wiki
 
+- `wiki:create` (grants `wiki_sections:create` and `wiki_pages:create`)
+- `wiki:read` (grants `wiki_sections:read` and `wiki_pages:read`)
+- `wiki:update` (grants `wiki_sections:update` and `wiki_pages:update`)
+- `wiki:delete` (grants `wiki_sections:delete` and `wiki_pages:delete`)
+
 #### Wiki Sections
 
 - `wiki_sections:create`
