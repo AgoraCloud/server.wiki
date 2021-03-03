@@ -1,5 +1,3 @@
-> **NOTE:** This is a work in progress and is not finalized yet
-
 # Overview
 
 The authorization approach used by AgoraCloud is a mixture between `role-based` and `claim-based` authorization.
