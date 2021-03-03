@@ -33,7 +33,7 @@ A workspace admin can, for a specific workspace:
 
 ## Permissions
 
-At a high level, this is what the hierarchy of resources in AgoraCloud looks like:
+At a high level, AgoraCloud has the following resource hierarchy:
 
 - Workspaces
   - Deployments
@@ -42,13 +42,6 @@ At a high level, this is what the hierarchy of resources in AgoraCloud looks lik
       - Project Tasks
   - Wiki Sections
     - Wiki Pages
-
-For example, a user needs to have the following permissions to create a project task:
-
-- `project_tasks:create`
-- `project_lanes:read`
-- `projects:read`
-- `workspaces:read`
 
 ### Workspaces
 
@@ -109,11 +102,22 @@ For example, a user needs to have the following permissions to create a project 
 - `project_tasks:update`
 - `project_tasks:delete`
 
+### Example
+
+For example, for a user to create a project task, they would need to have the following permissions:
+
+- `project_tasks:create`
+- `project_lanes:read`
+- `projects:read`
+- `workspaces:read`
+
 ## New Models
 
 ### Permission
 
-The permission schema will be used to keep track of a users roles and permissions. This is what a users permission object could look like:
+The permission schema will be used to keep track of a users roles and permissions.
+
+For example, a user with the ability to create deployments only would have the following permissions entry:
 
 ```json
 {
@@ -122,11 +126,17 @@ The permission schema will be used to keep track of a users roles and permission
     "id": "61218c8a1dc4e424ecffd9b81"
   },
   "roles": ["user"],
-  "permissions": ["workspaces:create"],
+  "permissions": ["workspaces:read"],
   "workspaces": {
     "workspaceIdHere": {
       "roles": ["user"],
-      "permissions": ["deployments:create"]
+      "permissions": [
+        "deployments:create",
+        "deployments:read",
+        "deployments:proxy",
+        "deployments:update",
+        "deployments:delete"
+      ]
     }
   }
 }
