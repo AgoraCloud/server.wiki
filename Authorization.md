@@ -115,7 +115,7 @@ or
 
 ### Workspace
 
-```
+```json
 {
   "id": "602e9fc2b16e7615190d2162",
   "name": "Testing1231313",
