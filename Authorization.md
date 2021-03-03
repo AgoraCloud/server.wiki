@@ -37,57 +37,86 @@ A workspace admin can, for a specific workspace:
 
 ### Workspaces
 
-- `create_workspace`
-- `read_workspace`
-- `update_workspace`
-- `delete_workspace`
+- `workspace:create`
+- `workspace:read`
+- `workspace:update`
+- `workspace:delete`
 
 ### Deployments
 
-- `create_deployment`
-- `read_deployment`
-- `proxy_deployment`
-- `update_deployment`
-- `delete_deployment`
+- `deployment:create`
+- `deployment:read`
+- `deployment:proxy`
+- `deployment:update`
+- `deployment:delete`
 
 ### Wiki
 
 #### Wiki Sections
 
-- `create_wiki_section`
-- `read_wiki_section`
-- `update_wiki_section`
-- `delete_wiki_section`
+- `wiki_section:create`
+- `wiki_section:read`
+- `wiki_section:update`
+- `wiki_section:delete`
 
 #### Wiki Pages
 
-- `create_wiki_page`
-- `read_wiki_page`
-- `update_wiki_page`
-- `delete_wiki_page`
+- `wiki_page:create`
+- `wiki_page:read`
+- `wiki_page:update`
+- `wiki_page:delete`
 
 ### Projects
 
 #### Projects
 
-- `create_project`
-- `read_project`
-- `update_project`
-- `delete_project`
+- `project:create`
+- `project:read`
+- `project:update`
+- `project:delete`
 
 #### Project Lanes
 
-- `create_project_lane`
-- `read_project_lane`
-- `update_project_lane`
-- `delete_project_lane`
+- `project_lane:create`
+- `project_lane:read`
+- `project_lane:update`
+- `project_lane:delete`
 
 #### Project Tasks
 
-- `create_project_task`
-- `read_project_task`
-- `update_project_task`
-- `delete_project_task`
+- `project_task:create`
+- `project_task:read`
+- `project_task:update`
+- `project_task:delete`
+
+## New Models
+
+### Permission
+
+```json
+{
+  "id": "6018c8a1dc4e424ecffd9b94",
+  "user": {
+    "id": "6018c8a1dc4e424ecffd9c12"
+  },
+  "permissions": ["workspace:create", "workspace:read", "workspace:update", "workspace:delete"]
+}
+```
+
+and
+
+```json
+{
+  "id": "6018c8a1dc4e424ecffd9b94",
+  "user": {
+    "id": "6018c8a1dc4e424ecffd9c12"
+  },
+  "workspace": {
+    "id": "2428c8a1dc4e424ecffd9c12"
+  },
+  "permissions": ["deployment:create", "deployment:read", "deployment:update", "deployment:delete"]
+}
+```
 
 ## Updated Models Example
 
@@ -98,7 +127,7 @@ A workspace admin can, for a specific workspace:
   "id": "6018c8a1dc4e424ecffd9b94",
   "fullName": "Said G",
   "email": "s.ghamra@hotmail.com",
-  "role": "admin"
+  "roles": ["admin"]
 }
 ```
 
@@ -109,7 +138,7 @@ or
   "id": "6018c8a1dc4e424ecffd9b94",
   "fullName": "Said G",
   "email": "s.ghamra@hotmail.com",
-  "role": "user"
+  "roles": ["user"]
 }
 ```
 
@@ -124,15 +153,9 @@ or
       "cpuCount": 2
     }
   },
-  "usersAndPermissions": [
+  "users": [
     {
-      "permissions": [
-        "create_deployment",
-        "read_deployment",
-        "proxy_deployment",
-        "update_deployment",
-        "delete_deployment"
-      ],
+      "roles": ["admin"],
       "user": {
         "id": "6018c8a1dc4e424ecffd9b94"
       }
