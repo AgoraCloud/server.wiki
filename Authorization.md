@@ -28,8 +28,9 @@ A workspace admin can, for a specific workspace:
 
 ## Roles
 
-- `admin`
 - `user`
+- `super_admin`
+- `workspace_admin`
 
 ## Actions
 
@@ -119,7 +120,7 @@ For example, for a user to create a project task, they would need to have the fo
 
 The permission schema will be used to keep track of a users roles and actions.
 
-For example, a user with full access to deployments only would have the following actions entry:
+For example, a user with full access to deployments only would have the following permissions schema:
 
 ```json
 {
@@ -128,11 +129,11 @@ For example, a user with full access to deployments only would have the followin
     "id": "61218c8a1dc4e424ecffd9b81"
   },
   "roles": ["user"],
-  "actions": ["workspaces:read"],
+  "permissions": ["workspaces:read"],
   "workspaces": {
-    "workspaceIdHere": {
+    "61218a8a1gc4r424ecffd9b81": {
       "roles": ["user"],
-      "actions": [
+      "permissions": [
         "deployments:create",
         "deployments:read",
         "deployments:proxy",
