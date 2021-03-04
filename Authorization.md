@@ -22,7 +22,7 @@ A workspace admin can, for a specific workspace:
 
 - CRUD all deployments, wiki sections, wiki pages, projects, project lanes and project tasks
 - Assign and retract workspace admin privileges to/from users
-- Assign and retract CRUD permissions to/from users (for example, grant a user the ability to CRUD deployments only)
+- Assign and retract CRUD actions to/from users (for example, grant a user the ability to CRUD deployments only)
 - Add and remove users
 - Specify the maximum number of deployments each specific user is allowed to create?
 
@@ -31,7 +31,7 @@ A workspace admin can, for a specific workspace:
 - `admin`
 - `user`
 
-## Permissions
+## Actions
 
 At a high level, AgoraCloud has the following resource hierarchy:
 
@@ -42,6 +42,8 @@ At a high level, AgoraCloud has the following resource hierarchy:
       - Project Tasks
   - Wiki Sections
     - Wiki Pages
+
+Each of the latter resources has CRUD actions, as follows:
 
 ### Workspaces
 
@@ -104,7 +106,7 @@ At a high level, AgoraCloud has the following resource hierarchy:
 
 ### Example
 
-For example, for a user to create a project task, they would need to have the following permissions:
+For example, for a user to create a project task, they would need to have the following actions:
 
 - `project_tasks:create`
 - `project_lanes:read`
@@ -115,9 +117,9 @@ For example, for a user to create a project task, they would need to have the fo
 
 ### Permission
 
-The permission schema will be used to keep track of a users roles and permissions.
+The permission schema will be used to keep track of a users roles and actions.
 
-For example, a user with full access to deployments only would have the following permissions entry:
+For example, a user with full access to deployments only would have the following actions entry:
 
 ```json
 {
@@ -126,11 +128,11 @@ For example, a user with full access to deployments only would have the followin
     "id": "61218c8a1dc4e424ecffd9b81"
   },
   "roles": ["user"],
-  "permissions": ["workspaces:read"],
+  "actions": ["workspaces:read"],
   "workspaces": {
     "workspaceIdHere": {
       "roles": ["user"],
-      "permissions": [
+      "actions": [
         "deployments:create",
         "deployments:read",
         "deployments:proxy",
