@@ -14,17 +14,17 @@
 
 | API                                                    | Method | Description                                 |
 | :----------------------------------------------------- | :----: | :------------------------------------------ |
-| /api/user/permissions                                  |  GET   | Get a users permissions                     |
+| /api/user/permissions                                  |  GET   | Get the logged in users permissions         |
 | /api/users/:userId/permissions                         |  PUT   | Update a users permissions application-wide |
 | /api/workspaces/:workspaceId/users/:userId/permissions |  PUT   | Update a users permissions workspace-wide   |
 
 # Users REST APIs
 
-| API       | Method | Description                                    |
-| :-------- | :----: | :--------------------------------------------- |
-| /api/user |  GET   | Get the current signed in users information    |
-| /api/user |  PUT   | Update the current signed in users information |
-| /api/user | DELETE | Delete the current signed in user              |
+| API       | Method | Description                            |
+| :-------- | :----: | :------------------------------------- |
+| /api/user |  GET   | Get the logged in users information    |
+| /api/user |  PUT   | Update the logged in users information |
+| /api/user | DELETE | Delete the logged in user              |
 
 # Workspaces REST APIs
 
