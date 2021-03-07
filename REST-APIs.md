@@ -12,12 +12,13 @@
 
 # Authorization REST APIs
 
-| API                                                    | Method | Description                                                                                 |
-| :----------------------------------------------------- | :----: | :------------------------------------------------------------------------------------------ |
-| /api/user/permissions                                  |  GET   | Get the logged in users permissions                                                         |
-| /api/users/:userId/permissions                         |  GET   | Get a users permissions (accessible by super admins only)                                   |
-| /api/users/:userId/permissions                         |  PUT   | Update a users permissions application-wide (accessible by super admins only)               |
-| /api/workspaces/:workspaceId/users/:userId/permissions |  PUT   | Update a users permissions workspace-wide (accessible by super admins and workspace admins) |
+| API                                                    | Method | Description                                                                                   |
+| :----------------------------------------------------- | :----: | :-------------------------------------------------------------------------------------------- |
+| /api/user/permissions                                  |  GET   | Get the logged in users permissions                                                           |
+| /api/users/:userId/permissions                         |  GET   | Get a users application-wide and workspace-wide permissions (accessible by super admins only) |
+| /api/users/:userId/permissions                         |  GET   | Get a users workspace-wide permissions (accessible by super admins and workspace admins)      |
+| /api/users/:userId/permissions                         |  PUT   | Update a users permissions application-wide (accessible by super admins only)                 |
+| /api/workspaces/:workspaceId/users/:userId/permissions |  PUT   | Update a users permissions workspace-wide (accessible by super admins and workspace admins)   |
 
 # Users REST APIs
 
