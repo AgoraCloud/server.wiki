@@ -12,11 +12,12 @@
 
 # Authorization REST APIs
 
-| API                                                    | Method | Description                                 |
-| :----------------------------------------------------- | :----: | :------------------------------------------ |
-| /api/user/permissions                                  |  GET   | Get the logged in users permissions         |
-| /api/users/:userId/permissions                         |  PUT   | Update a users permissions application-wide |
-| /api/workspaces/:workspaceId/users/:userId/permissions |  PUT   | Update a users permissions workspace-wide   |
+| API                                                    | Method | Description                                                                                 |
+| :----------------------------------------------------- | :----: | :------------------------------------------------------------------------------------------ |
+| /api/user/permissions                                  |  GET   | Get the logged in users permissions                                                         |
+| /api/users/:userId/permissions                         |  GET   | Get a users permissions (accessible by super admins only)                                   |
+| /api/users/:userId/permissions                         |  PUT   | Update a users permissions application-wide (accessible by super admins only)               |
+| /api/workspaces/:workspaceId/users/:userId/permissions |  PUT   | Update a users permissions workspace-wide (accessible by super admins and workspace admins) |
 
 # Users REST APIs
 
