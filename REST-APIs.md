@@ -10,6 +10,14 @@
 | /api/auth/change-password |  POST  | Allows users to change their password                                              |
 | /api/auth/verify-account  |  POST  | Allows users to verify their account after sign up                                 |
 
+# Authorization REST APIs
+
+| API                                                    | Method | Description                                 |
+| :----------------------------------------------------- | :----: | :------------------------------------------ |
+| /api/user/permissions                                  |  GET   | Get a users permissions                     |
+| /api/users/:userId/permissions                         |  PUT   | Update a users permissions application-wide |
+| /api/workspaces/:workspaceId/users/:userId/permissions |  PUT   | Update a users permissions workspace-wide   |
+
 # Users REST APIs
 
 | API       | Method | Description                                    |
