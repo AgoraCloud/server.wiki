@@ -1,8 +1,10 @@
 ## Date
 
-March 8, 2021 at 12:00 PM
+March 8, 2021 at 12:05 PM
 
 ## Duration
+
+70 minutes
 
 ## Participants
 
@@ -19,12 +21,18 @@ March 8, 2021 at 12:00 PM
 
 ## Discussion Topics
 
--
+- Said walked the team through the new authorization feature (code, roles and actions)
+- Marcs deployment progress
+- Waleeds my profile page and workspace settings pages progress
+- The layout and functionality of the projects pages
 
 ## Action Items
 
--
+- Said demoed the new authorization functionality and REST APIs
+- Marc demoed the edit and proxy deployment functionality
+- Waleed demoed the my profile page functionality
+- Marc helped Waleed with a routing and forms issue he was facing
 
 ## Decisions
 
--
+- The ui team will finish their issues by tonight so that Said can create the `v0.6.0` release for the ui
