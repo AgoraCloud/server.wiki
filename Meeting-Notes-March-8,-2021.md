@@ -32,7 +32,9 @@ March 8, 2021 at 12:05 PM
 - Marc demoed the edit and proxy deployment functionality
 - Waleed demoed the my profile page functionality
 - Marc helped Waleed with a routing and forms issue he was facing
+- Issues were assigned to Sprint 7 for both the ui and server teams
 
 ## Decisions
 
 - The ui team will finish their issues by tonight so that Said can create the `v0.6.0` release for the ui
+- The projects pages will look similar to GitHub's projects layout/pages
