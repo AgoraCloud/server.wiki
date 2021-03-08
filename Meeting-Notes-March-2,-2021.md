@@ -1,6 +1,6 @@
 ## Date
 
-March 1, 2021 at 1:00 PM
+March 2, 2021 at 1:00 PM
 
 ## Duration
 
