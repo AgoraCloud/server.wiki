@@ -23,7 +23,13 @@ March 12, 2021 at 10:05 AM
 - Remaining functionality that needs to be implemented for deployments by Marc
 - The layout of the projects page (to be implemented by Waleed)
 - Remaining tasks that need to be done for the UI
-
+- What we want completed by Sprint 10 (April 5th) and the end of Capstone 1:
+  - Wiki
+  - Tasks
+  - Permissions
+  - User management 
+  - Deployments
+  - Polishing the whole thing off
 ## Action Items
 
 - Marc helped Waleed with form issues he was having
