@@ -1,3 +1,5 @@
+> For a more detailed description of all REST APIs, please check the [Swagger documentation](https://github.com/AgoraCloud/server#swagger-ui-api-documentation).
+
 # Authentication REST APIs
 
 | API                       | Method | Description                                                                        |
