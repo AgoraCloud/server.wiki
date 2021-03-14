@@ -36,13 +36,15 @@
 
 # Workspaces REST APIs
 
-| API                 | Method | Description                               |
-| :------------------ | :----: | :---------------------------------------- |
-| /api/workspaces     |  GET   | Get all the users workspaces              |
-| /api/workspaces/:id |  GET   | Get the users workspace with the given id |
-| /api/workspaces     |  POST  | Create a workspace                        |
-| /api/workspaces/:id |  PUT   | Update a workspace with the given id      |
-| /api/workspaces/:id | DELETE | Delete a workspace with the given id      |
+| API                                        | Method | Description                                                                                                              |
+| :----------------------------------------- | :----: | :----------------------------------------------------------------------------------------------------------------------- |
+| /api/workspaces                            |  GET   | Get all the users workspaces                                                                                             |
+| /api/workspaces/:id                        |  GET   | Get the users workspace with the given id                                                                                |
+| /api/workspaces                            |  POST  | Create a workspace                                                                                                       |
+| /api/workspaces/:id                        |  PUT   | Update a workspace with the given id                                                                                     |
+| /api/workspaces/:workspaceId/users         |  PUT   | Add a user to the workspace with the given id (accessible by super admins and workspace admins)                          |
+| /api/workspaces/:id                        | DELETE | Delete a workspace with the given id                                                                                     |
+| /api/workspaces/:workspaceId/users/:userId | DELETE | Remove the user with the given id from the workspace with the given id (accessible by super admins and workspace admins) |
 
 # Deployments REST APIs
 
