@@ -24,11 +24,15 @@
 
 # Users REST APIs
 
-| API       | Method | Description                            |
-| :-------- | :----: | :------------------------------------- |
-| /api/user |  GET   | Get the logged in users information    |
-| /api/user |  PUT   | Update the logged in users information |
-| /api/user | DELETE | Delete the logged in user              |
+| API            | Method | Description                                                         |
+| :------------- | :----: | :------------------------------------------------------------------ |
+| /api/user      |  GET   | Get the logged in users information                                 |
+| /api/user      |  PUT   | Update the logged in users information                              |
+| /api/user      | DELETE | Delete the logged in user                                           |
+| /api/users     |  GET   | Get all users (accessible by super admins only)                     |
+| /api/users     |  POST  | Create a user (accessible by super admins only)                     |
+| /api/users/:id |  PUT   | Update the user with the given id (accessible by super admins only) |
+| /api/users/:id | Delete | Delete the user with the given id (accessible by super admins only) |
 
 # Workspaces REST APIs
 
