@@ -22,6 +22,13 @@
 | /api/users/:userId/permissions                         |  PUT   | Update a users permissions application-wide (accessible by super admins only)                 |
 | /api/workspaces/:workspaceId/users/:userId/permissions |  PUT   | Update a users permissions workspace-wide (accessible by super admins and workspace admins)   |
 
+# Auditing REST APIs
+
+| API                                | Method | Description                                                                                              |
+| :--------------------------------- | :----: | :------------------------------------------------------------------------------------------------------- |
+| /api/audit                         |  GET   | Get all audit logs (accessible by super admins only)                                                     |
+| /api/workspaces/:workspaceId/audit |  GET   | Get all audit logs for the workspace with the given id (accessible by super admins and workspace admins) |
+
 # Users REST APIs
 
 | API            | Method | Description                                                         |
