@@ -4,6 +4,8 @@ March 22, 2021 at 12:00 PM
 
 ## Duration
 
+45 minutes
+
 ## Participants
 
 | Member Name  | Is Present |
@@ -19,12 +21,18 @@ March 22, 2021 at 12:00 PM
 
 ## Discussion Topics
 
--
+- Said discussed the new auditing feature of the server
+- The layout and functionality of the projects feature
+- The layout and functionality of the wiki feature
+- How metrics (cpu, memory and storage) should be displayed for workspaces and deployments
 
 ## Action Items
 
--
+- Issues were assigned to sprint 9 for both the ui and server teams
+- Waleed demoed the new CRUD functionality of the projects page
+- Waleed demoed the new create workspace page (previously a modal)
+- Marc demoed his wiki pages progress
 
 ## Decisions
 
--
+- Our next meeting will be Friday March 26, 2021 at 10:00 AM
