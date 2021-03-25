@@ -48,6 +48,7 @@
 | /api/workspaces                            |  GET   | Get all the users workspaces                                                                                             |
 | /api/workspaces/:id                        |  GET   | Get the users workspace with the given id                                                                                |
 | /api/workspaces/:workspaceId/metrics       |  GET   | Get the metrics of the workspace with the given id                                                                       |
+| /api/workspaces/:workspaceId/users         |  GET   | Get all users in the workspace with the given id                                                                         |
 | /api/workspaces                            |  POST  | Create a workspace                                                                                                       |
 | /api/workspaces/:id                        |  PUT   | Update a workspace with the given id                                                                                     |
 | /api/workspaces/:workspaceId/users         |  PUT   | Add a user to the workspace with the given id (accessible by super admins and workspace admins)                          |
