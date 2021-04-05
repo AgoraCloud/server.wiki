@@ -4,6 +4,8 @@ April 5, 2021 at 4:30 PM
 
 ## Duration
 
+70 minutes
+
 ## Participants
 
 | Member Name  | Is Present |
