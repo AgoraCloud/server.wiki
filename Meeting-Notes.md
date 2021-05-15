@@ -1,6 +1,6 @@
 ## Capstone 2
 
-- [May 15, 2021](https://github.com/AgoraCloud/server/wiki/Meeting-Notes-May-15,-2021)
+-
 
 ## Capstone 1
 
@@ -27,6 +27,6 @@
 - [January 12, 2021](https://github.com/AgoraCloud/server/wiki/Meeting-Notes---January-12,-2021)
 - [January 11, 2021](https://github.com/AgoraCloud/server/wiki/Meeting-Notes---January-11,-2021)
 
-### Template
+## Template
 
 [Meeting Notes Template](https://github.com/AgoraCloud/server/wiki/Meeting-Notes-Template)
