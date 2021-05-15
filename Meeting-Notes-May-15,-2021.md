@@ -41,6 +41,8 @@ May 15, 2021 at 3:15 PM
 
 ## Issues and Features
 
+> The following issues and features, for both the ui and server, will be converted into issues and assigned to Milestones on GitHub
+
 ### Server
 
 - Created a shared npm package for the data models
