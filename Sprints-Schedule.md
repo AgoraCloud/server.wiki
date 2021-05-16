@@ -1,5 +1,3 @@
-# Sprints Schedule
-
 ## Summer 2021
 
 We will be doing bi-weekly sprints.
