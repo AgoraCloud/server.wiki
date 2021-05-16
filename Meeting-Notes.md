@@ -1,4 +1,4 @@
-## Capstone 2
+## Summer 2021
 
 - [May 15, 2021](https://github.com/AgoraCloud/server/wiki/Meeting-Notes-May-15,-2021)
 
