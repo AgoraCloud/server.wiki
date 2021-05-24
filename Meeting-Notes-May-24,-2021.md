@@ -23,7 +23,7 @@ May 24, 2021 at 2:10 PM
 ## Discussion Topics
 
 - Said showed Marc and Waleed our new sprints (GitHub milestones) and [sprint boards](https://github.com/orgs/AgoraCloud/projects) in GitHub
-- Said showed Marc and Waleed the new `@agoracloud/common` repository and npm package in the NPM registry (see [#73](https://github.com/AgoraCloud/server/issues/73) for more details)
+- Said showed Marc and Waleed the new `@agoracloud/common` repository and npm package in the NPM registry (see [#73](https://github.com/AgoraCloud/server/issues/73#issuecomment-846686350) for more details)
 - Said discussed all the changes he had to make to integrate the new `@agoracloud/common` package into the server
 - Marc discussed all the progress he has made in regards to a new package for forms and data models abstraction for the ui (see [#61](https://github.com/AgoraCloud/ui/issues/61))
   - Framework for managing and handling forms, data models and API calls in React
