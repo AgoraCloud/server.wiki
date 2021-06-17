@@ -43,6 +43,7 @@ At a high level, AgoraCloud has the following resource hierarchy:
       - Project Tasks
   - Wiki Sections
     - Wiki Pages
+  - Shortcuts
 
 Each of the latter resources has CRUD actions, as follows:
 
@@ -104,6 +105,14 @@ Each of the latter resources has CRUD actions, as follows:
 - `project_tasks:read`
 - `project_tasks:update`
 - `project_tasks:delete`
+
+### Shortcuts
+
+- `shortcuts:create`
+- `shortcuts:read`
+- `shortcuts:proxy`
+- `shortcuts:update`
+- `shortcuts:delete`
 
 ### Example
 
