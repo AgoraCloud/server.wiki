@@ -132,3 +132,13 @@
 | /api/workspaces/:workspaceId/projects/:projectId/lanes/:laneId/tasks     |  POST  | Create a task in the given project lane and workspace                   |
 | /api/workspaces/:workspaceId/projects/:projectId/lanes/:laneId/tasks/:id |  PUT   | Update a task with the given id in the given project lane and workspace |
 | /api/workspaces/:workspaceId/projects/:projectId/lanes/:laneId/tasks/:id | DELETE | Delete a task with the given id in the given project lane and workspace |
+
+# Shortcuts REST APIs
+
+| API                                        | Method | Description                                                     |
+| ------------------------------------------ | :----: | --------------------------------------------------------------- |
+| /api/workspaces/:workspaceId/shortcuts     |  GET   | Get all the users shortcuts in the given workspace              |
+| /api/workspaces/:workspaceId/shortcuts/:id |  GET   | Get the users shortcut with the given id in the given workspace |
+| /api/workspaces/:workspaceId/shortcuts     |  POST  | Create a shortcut in the given workspace                        |
+| /api/workspaces/:workspaceId/shortcuts/:id |  PUT   | Update a shortcut with the given id in the given workspace      |
+| /api/workspaces/:workspaceId/shortcuts/:id | DELETE | Delete a shortcut with the given id in the given workspace      |
