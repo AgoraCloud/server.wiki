@@ -11,8 +11,8 @@ July 6, 2021 at 8:30 PM
 | Member Name  | Is Present |
 | :----------- | :--------: |
 | Said Ghamra  |     ✔      |
-| Waleed Zafar |     ✔      |
-| Marc Frame   |     ❌     |
+| Waleed Zafar |     ❌     |
+| Marc Frame   |     ✔      |
 
 ## Goals
 
