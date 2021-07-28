@@ -1,9 +1,9 @@
-# Administration
+## Administration
 - [Project Outline](https://github.com/AgoraCloud/server/wiki/Project-Outline)
 - [Meeting Notes](https://github.com/AgoraCloud/server/wiki/Meeting-Notes)
 - [Sprints Schedule](https://github.com/AgoraCloud/server/wiki/Sprints-Schedule)
 
-# Server
+## Server
 - [REST APIs](https://github.com/AgoraCloud/server/wiki/REST-APIs)
 - [Environment Variables](https://github.com/AgoraCloud/server/wiki/Environment-Variables)
 - [Events](https://github.com/AgoraCloud/server/wiki/Events)
