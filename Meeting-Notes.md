@@ -1,5 +1,6 @@
 ## Summer 2021
 
+- [August 3, 2021](https://github.com/AgoraCloud/server/wiki/Meeting-Notes-August-3,-2021)
 - [July 27, 2021](https://github.com/AgoraCloud/server/wiki/Meeting-Notes-July-27,-2021)
 - [July 13, 2021](https://github.com/AgoraCloud/server/wiki/Meeting-Notes-July-13,-2021)
 - [July 6, 2021](https://github.com/AgoraCloud/server/wiki/Meeting-Notes-July-6,-2021)
