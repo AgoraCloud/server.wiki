@@ -33,11 +33,13 @@ October 4, 2021 at 11:30 AM
   - Waleed will research best practices for using cypress, the UI automation framework, before committing the test suites
 - The team discussed when the [@mars-man/models package](https://www.npmjs.com/package/@mars-man/models) integration should be done (due date)
 - The team discussed how many features should be delivered for SEG4105 (4th year project management course), as the team is using their Capstone 2 project for the SEG4105 course. A few ideas were discussed. However, the team decided to:
+  - Use the Capstone 2 (SEG4911) meeting notes to track SEG4105 project meeting notes (since the team is using the same project for both courses)
   - Implement one feature that spans 6 weeks
-  - Create an education oriented MVP (minimum viable product) using AgoraCloud's existing platform and technologies.
+  - Create an education oriented MVP (minimum viable product) using AgoraCloud's existing platform and technologies:
     - The project aims to breathe new life into older laptops and PC's present in middle schools and high schools, by allowing students to access cloud based Ubuntu and VSCode environments using any web browser. This will be a feature that will be developed over 6 weeks, by all members of the team.
     - Marc and Waleed will build a brand new web app (a simple one as this is an MVP). Said will create a wrapper API on the server that will be used by the web app to create workspaces and deployments.
     - This feature will not affect any of the issues or scopes pertaining to Capstone 2 (SEG4911) work.
+    - Here is an overview created by Marc: ![image](https://cdn.discordapp.com/attachments/832434457968377856/894614067048755230/download.png)
 
 ## Decisions
 
