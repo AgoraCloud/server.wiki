@@ -39,12 +39,11 @@ October 4, 2021 at 11:30 AM
     - The project aims to breathe new life into older laptops and PC's present in middle schools and high schools, by allowing students to access cloud based Ubuntu and VSCode environments using any web browser. This will be a feature that will be developed over 6 weeks, by all members of the team.
     - Marc and Waleed will build a brand new web app (a simple one as this is an MVP). Said will create a wrapper API on the server that will be used by the web app to create workspaces and deployments.
     - This feature will not affect any of the issues or scopes pertaining to Capstone 2 (SEG4911) work.
-    - Here is an overview created by Marc: ![image](https://cdn.discordapp.com/attachments/832434457968377856/894614067048755230/download.png)
+    - Here is the MVP overview created by Marc: ![image](https://cdn.discordapp.com/attachments/832434457968377856/894614067048755230/download.png)
 
 ## Decisions
 
 - We are aiming to finish the integration of the [@mars-man/models package](https://www.npmjs.com/package/@mars-man/models) into all the forms and models in the UI by October 15, 2021 (please see [#66](https://github.com/AgoraCloud/ui/issues/66) for more information)
--
 
 ## Action Items
 
