@@ -67,6 +67,8 @@
 | /api/workspaces/:workspaceId/deployments             |  POST  | Create a deployment in the given workspace                                |
 | /api/workspaces/:workspaceId/deployments/:id         |  PUT   | Update a deployment with the given id in the given workspace              |
 | /api/workspaces/:workspaceId/deployments/:id         | DELETE | Delete a deployment with the given id in the given workspace              |
+| /api/workspaces/:workspaceId/deployments/:id /on     |  PUT   | Turn on the deployment with the given id in the given workspace           |
+| /api/workspaces/:workspaceId/deployments/:id /off    |  PUT   | Turn off the deployment with the given id in the given workspace          |
 
 # Proxy REST APIs
 

@@ -25,11 +25,13 @@ Events related to workspaces.
 
 Events related to deployments.
 
-|     Event Name     | Description                                                                                                                                                                       |
-| :----------------: | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| deployment.created | Emitted when a deployment is created. It is handled by the KubernetesClientService, which will create all the necessary Kubernetes secrets, configmaps, services and deployments. |
-| deployment.updated | Emitted when a deployment is updated. It is handled by the KubernetesClientService, which will update the Kubernetes deployment based off the changes.                            |
-| deployment.deleted | Emitted when a deployment is deleted. It is handled by the KubernetesClientService, which will delete all the Kubernetes secrets, configmaps, services and deployments.           |
+|          Event Name          | Description                                                                                                                                                                       |
+| :--------------------------: | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|      deployment.created      | Emitted when a deployment is created. It is handled by the KubernetesClientService, which will create all the necessary Kubernetes secrets, configmaps, services and deployments. |
+|      deployment.updated      | Emitted when a deployment is updated. It is handled by the KubernetesClientService, which will update the Kubernetes deployment based off the changes.                            |
+|      deployment.deleted      | Emitted when a deployment is deleted. It is handled by the KubernetesClientService, which will delete all the Kubernetes secrets, configmaps, services and deployments.           |
+| deployment.connection.opened | Emitted when a deployment's websocket connection is being proxied by the server. It is handled by the KubernetesService, which will update the deployments usage status.          |
+| deployment.connection.closed | Emitted when a deployment's websocket connection is closed by the user. It is handled by the KubernetesService, which will update the deployments usage status.                   |
 
 # Wiki Events
 
