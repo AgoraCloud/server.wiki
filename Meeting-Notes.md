@@ -1,5 +1,6 @@
 ## Capstone 2
 
+- [November 1, 2021](https://github.com/AgoraCloud/server/wiki/Meeting-Notes-November-1,-2021)
 - [October 29, 2021 - Meeting with the TA Youssef](https://github.com/AgoraCloud/server/wiki/Meeting-Notes-October-29,-2021)
 - [October 25, 2021](https://github.com/AgoraCloud/server/wiki/Meeting-Notes-October-25,-2021)
 - [October 18, 2021](https://github.com/AgoraCloud/server/wiki/Meeting-Notes-October-18,-2021)
