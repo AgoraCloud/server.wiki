@@ -39,7 +39,7 @@ November 1, 2021 at 7:00 PM
 
 ## Decisions
 
-- NEXT MEETING TODO HERE
+- Our next meeting will be on November 8, 2021 at 7:00 PM
 
 ## Action Items
 
@@ -50,4 +50,4 @@ November 1, 2021 at 7:00 PM
 
 ## Resources
 
-- [Sprint 25 Kanban board](https://github.com/orgs/AgoraCloud/projects/24)
+- [Sprint 25 Kanban board](https://github.com/orgs/AgoraCloud/projects/25)
