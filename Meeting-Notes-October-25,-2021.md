@@ -20,7 +20,7 @@ October 25, 2021 at 7:10 PM
 
 - Discuss sprint 23 progress for the ui team
 - Assign issues to sprint 24 for the ui and server teams
-- Break down the SEG4105 project pitch into scopes
+- **SEG4105** - Break down the SEG4105 project pitch into scopes
 
 ## Discussion Topics
 
@@ -32,7 +32,7 @@ October 25, 2021 at 7:10 PM
   - Marc and Said tested the UI together and wrote down all the issues discovered. To see the list of all current known issues, please see [this](https://github.com/AgoraCloud/ui/issues/66#issuecomment-951447847) comment.
 - Marc and Said discussed whether we should proceed with the [@mars-man/models package](https://www.npmjs.com/package/@mars-man/models) integration. Marc and Said discussed that it is too late to park this now and that the branch is in a somewhat good state with issues that will be fixed by Friday.
 - Waleed wrapped up the work on the e2e test suite for menus in the side and top bar of the app [#82](https://github.com/AgoraCloud/ui/issues/82). Waleed faced a roadblock while working on the projects page e2e test suite as the delete functionality for the projects is broken [#83](https://github.com/AgoraCloud/ui/issues/83) so he will work with Said and Marc to figure out the solution for finishing this task.     
-- **SEG4105** Marc and Said discussed the update pitch and broke down the SEG4105 pitch into scopes:
+- **SEG4105** - Marc and Said discussed the update pitch and broke down the SEG4105 pitch into scopes:
   - Server
     - Create a new server repository
     - Implement deployment scaling method
