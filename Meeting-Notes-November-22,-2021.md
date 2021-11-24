@@ -40,6 +40,7 @@ November 22, 2021 at 7:10 PM
 
 - Our demo meeting will be this Wednesday November 24, 2021 at 11:30 AM
 - Our next meeting will be on November 29, 2021 at 7:00 PM
+- **SEG4105** - The team will meet tomorrow November 23, 2021 at 7:00 PM to test the UI and finalize project deliverable 3
 
 ## Action Items
 
