@@ -1,5 +1,6 @@
 ## Capstone 2
 
+- [November 29, 2021](https://github.com/AgoraCloud/server/wiki/Meeting-Notes-November-29,-2021)
 - [November 26, 2021](https://github.com/AgoraCloud/server/wiki/Meeting-Notes-November-26,-2021)
 - [November 24, 2021](https://github.com/AgoraCloud/server/wiki/Meeting-Notes-November-24,-2021)
 - [November 23, 2021](https://github.com/AgoraCloud/server/wiki/Meeting-Notes-November-23,-2021)
