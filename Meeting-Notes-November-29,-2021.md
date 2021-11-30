@@ -4,7 +4,7 @@ November 29, 2021 at 7:20 PM
 
 ## Duration
 
-X minutes
+25 minutes
 
 ## Participants
 
